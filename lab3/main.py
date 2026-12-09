@@ -1,15 +1,3 @@
-"""实验 3：创建型设计模式。
-
-四个模式各有一个小例子，全部围绕同一个游戏主题，这样四个例子看起来
-像同一个项目里的四块，而不是四段互不相干的代码。
-
-    1. Singleton       — GameConfig：整个游戏只有一份配置
-    2. Factory Method  — 兵营造兵，子类决定造什么兵
-    3. Abstract Factory— 种族工厂，一次造一整套（单位 + 塔）
-    4. Builder         — 工程师一步步把要塞拼出来
-
-"""
-
 from abc import ABC, abstractmethod
 
 

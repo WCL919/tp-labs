@@ -1,15 +1,3 @@
-"""实验 2：面向对象基础。
-
-    GameObject              ← 所有游戏对象的基类
-    |-- Building            ← 建筑
-    |   |-- Fort            ← 要塞，实现 Attacker（能打）
-    |   `-- MobileHome      ← 房车，实现 Moveable（能跑）
-    `-- Unit                ← 单位
-        `-- Archer          ← 弓箭手，实现 Attacker 和 Moveable
-
-运行方式：python main.py
-"""
-
 from abc import ABC, abstractmethod
 
 
